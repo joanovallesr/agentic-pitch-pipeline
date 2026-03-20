@@ -21,10 +21,10 @@
 **Agentic Pitch Pipeline** is an end-to-end AI system that analyzes MLB pitch data in real time and identifies **+EV (Expected Value)** betting opportunities.
 
 It combines:
-- 📊 Structured Statcast data  
-- 🧠 Retrieval-Augmented Generation (RAG) from scouting reports  
-- 🤖 Predictive deep learning models  
-- 🔄 Multi-agent orchestration  
+- Structured Statcast data  
+- Retrieval-Augmented Generation (RAG) from scouting reports  
+- Predictive deep learning models  
+- Multi-agent orchestration  
 
 > The result: a system that thinks like a data scientist, analyst, and betting strategist — simultaneously.
 
@@ -171,7 +171,7 @@ Logic: IF Intrinsic % > Implied % + Margin → Trigger Webhook Alert
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Live streaming data pipeline (Kafka)
 - Feature store (Feast)
