@@ -1,0 +1,16 @@
+langchain
+langgraph
+pinecone-client
+sqlalchemy
+psycopg2-binary  # If we use PostgreSQL for our SQL database
+pandas
+python-dotenv
+langchain-community
+langchain-openai
+langchain-pinecone
+torch
+mlflow
+fastapi
+uvicorn[standard]
+pydantic
+pybaseball

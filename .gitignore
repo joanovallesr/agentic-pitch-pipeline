@@ -1,0 +1,25 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and Secrets
+.env
+.venv/
+env/
+venv/
+
+# Databases and Large Files
+*.db
+*.sqlite3
+mlruns/
+outputs/
+
+# IDE and Tooling
+.vscode/
+.idea/
+.qodo/
+.DS_Store
+
+# Docker
+.docker/
